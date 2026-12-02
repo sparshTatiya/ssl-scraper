@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-02T08:27:11.230311+00:00",
+    "scraped_at": "2026-12-02T19:13:01.764299+00:00",
     "source": "montgomerycountymd.galaxydigital.com",
-    "total_count": 2160,
-    "ssl_count": 2160
+    "total_count": 2161,
+    "ssl_count": 2161
   },
   "opportunities": [
     {
@@ -71268,6 +71268,39 @@
       "needdate": "Dec 6, 2026",
       "registrationclosed": "",
       "needhoursdescription": "11am-5pm",
+      "needagerequirements": "",
+      "minAge": 0,
+      "maxAge": 0,
+      "needallowteams": true,
+      "needvolunteersneeded": 0,
+      "needcontact": "",
+      "interests": "Events / Collections",
+      "qualifications": "",
+      "initiativetitle": "MCPS SSL",
+      "isSSL": true,
+      "isFamilyFriendly": true,
+      "isOutdoors": false,
+      "isVirtual": false,
+      "tags": [],
+      "dateadded": "",
+      "dateupdated": "",
+      "agencyid": ""
+    },
+    {
+      "id": "1350927",
+      "needtitle": "Community Day of Service - Montgomery County Inaugural Weekend",
+      "agencyname": "Montgomery County Volunteer Center",
+      "needdetails": "Before we celebrate, we serve!\nJoin us on\nSaturday, December 5, from 11:00 a.m. to 1:00 p.m.\n, at the Upcounty Regional Services Center for a family-friendly Day of Service as part of County Executive-elect Will Jawando's Inaugural Weekend!\nRoll Up Your Sleeves and Serve!\nParticipate in hands-on service projects that directly benefit Montgomery County residents:\nThe CORE Foundation:\nHelp assemble shower kits and CARE packages for individuals and families in need.\nThe Upcounty Hub:\nJoin hands-on service activities supporting local families and community members.\nToy & Coat Drive:\nHelp spread warmth and joy by donating toys and coats for families in need.\nVideo Game Truck: The\nMontgomery County Collaboration Council\nwill host a video game truck at the Day of Service! Youth will have an opportunity to share their ideas, make their voices heard, and enjoy video games while connecting with their peers.\nExplore the Volunteer & Resource Fair\nMeet local nonprofit and community organizations, learn about the resources they provide, and discover ways to stay involved beyond the event.\nThe\nMontgomery County Volunteer Center (MCVC)\nwill also be on-site to help you explore volunteer opportunities throughout the County and connect with organizations making a difference in our communities.\nStudents Can Earn SSL Hours!\nMontgomery County Public Schools (MCPS) students can earn\n2 Student Service Learning (SSL) hours\nfor participating in the full event.\nEvent Details\nDate:\nSaturday, December 5\nTime:\n11:00 a.m. – 1:00 p.m.\nLocation:\nUpcounty Regional Services Center\nWho:\nFamilies, students, and community members of all ages and abilities\nCome ready to serve, connect, and make an impact!\nTogether, we can strengthen our community, support our neighbors, and celebrate the spirit of service that brings Montgomery County together.",
+      "needlinkURL": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=1350927",
+      "signupURL": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=1350927",
+      "needaddress": "Location Dot Shift\n 12900 Middlebrook Road\n Germantown, MD\n  20874",
+      "needcity": "",
+      "needstate": "MD",
+      "needzip": "",
+      "needdatetype": "Dec 5, 2026",
+      "needdate": "Dec 5, 2026",
+      "registrationclosed": "",
+      "needhoursdescription": "11:00 AM - 1:00 PM",
       "needagerequirements": "",
       "minAge": 0,
       "maxAge": 0,
