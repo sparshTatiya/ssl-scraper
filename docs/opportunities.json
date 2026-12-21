@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-18T01:54:18.971033+00:00",
+    "scraped_at": "2026-12-21T20:02:02.575916+00:00",
     "source": "montgomerycountymd.galaxydigital.com",
-    "total_count": 2213,
-    "ssl_count": 2213
+    "total_count": 2214,
+    "ssl_count": 2214
   },
   "opportunities": [
     {
@@ -73029,6 +73029,39 @@
       "isSSL": true,
       "isFamilyFriendly": false,
       "isOutdoors": false,
+      "isVirtual": false,
+      "tags": [],
+      "dateadded": "",
+      "dateupdated": "",
+      "agencyid": ""
+    },
+    {
+      "id": "1359194",
+      "needtitle": "Prathertown Earth Day event",
+      "agencyname": "Prathertown Community Development Corporation",
+      "needdetails": "Join us in \nhonoring Earth Day\n with a community cleanup and gardening in Prathertown! Together, we’ll make a hands-on difference by keeping our local environment healthy and beautiful on Saturday, April 17, from 9:00 am to 2:00 pm (weather permitting).  \nSpend a Saturday outdoors enjoying the fresh air, connecting with neighbors, and helping care for our planet. Participants will collect litter and recyclables along 1.5 miles Wightman Road. Students can earn SSL hours. We’ll meet at \nthe corner of Prathertown and Wightman Road\n. In the morning we will be having a community cleanup, followed by sustainable gardening. We will work together to count and take photos of every bag of trash collected for a report to the Department of Transportation. You’re also welcome to bring a canned food item for our Earth Day food drive supporting local families. \nImpact\nPrathertown is a neighborhood in Gaithersburg originally founded in 1883 by emancipated people. It has a long and deep rooted history that is evident today in Prathertown's many artifacts and historical homes. By volunteering, you will be contributing to the health of Prathertown’s environment and reducing litter.  \nBy collecting and removing litter from Prathertown, the animals benefit from a cleaner, safer habitat that helps protect them from pollution, injury, and contaminated food sources.  \nRegistering\nBy registering, you acknowledge that volunteering may involve physical activity, handling sharp or heavy objects, and contact with unfamiliar persons or animals. Please exercise reasonable care and understand you assume any personal risk of injury or property damage.\nParticipants Should:\nWear long-sleeve shirts and pants\nApply sunscreen and insect repellent\nProvide a contact number in case of schedule or weather updates\nBring a reusable water bottle\nArrive on time by 9 am!\nKeeping all participants safe is our highest priority. Parents or guardians may contact us directly with any questions or concerns. \nContact: \ninfo@prathertown.org - Phone: (301) 258-1003 - www.prathertown.org \nPlease note: No restrooms are available on-site. Breaks will be provided\nStudent participation in this service project is at the discretion of the student’s parent/guardian \nand must be completed outside of school hours in a public space under direct supervision of the nonprofit organization\n. The nonprofit organization is responsible for maintaining student safety. Parents/guardians should contact the nonprofit directly with any questions and/or concerns.",
+      "needlinkURL": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=1359194",
+      "signupURL": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=1359194",
+      "needaddress": "Location Dot Shift\n Prathertown Rd\n Gaithersburg, MD 20879",
+      "needcity": "Location Dot Shift\n Prathertown Rd\n Gaithersburg",
+      "needstate": "MD",
+      "needzip": "20879",
+      "needdatetype": "Apr 17, 2027",
+      "needdate": "Apr 17, 2027",
+      "registrationclosed": "",
+      "needhoursdescription": "9am - 2pm; 9:00 am to 2:00 pm",
+      "needagerequirements": "",
+      "minAge": 0,
+      "maxAge": 0,
+      "needallowteams": false,
+      "needvolunteersneeded": 0,
+      "needcontact": "",
+      "interests": "Environment",
+      "qualifications": "",
+      "initiativetitle": "MCPS SSL",
+      "isSSL": true,
+      "isFamilyFriendly": true,
+      "isOutdoors": true,
       "isVirtual": false,
       "tags": [],
       "dateadded": "",
