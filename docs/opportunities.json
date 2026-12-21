@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-21T20:02:02.575916+00:00",
+    "scraped_at": "2026-12-21T21:55:41.599827+00:00",
     "source": "montgomerycountymd.galaxydigital.com",
-    "total_count": 2214,
-    "ssl_count": 2214
+    "total_count": 2215,
+    "ssl_count": 2215
   },
   "opportunities": [
     {
@@ -73063,6 +73063,39 @@
       "isFamilyFriendly": true,
       "isOutdoors": true,
       "isVirtual": false,
+      "tags": [],
+      "dateadded": "",
+      "dateupdated": "",
+      "agencyid": ""
+    },
+    {
+      "id": "1359062",
+      "needtitle": "Spay/Neuter Grant Project",
+      "agencyname": "Animal Welfare League of Montgomery County",
+      "needdetails": "AWLMC a NO KILL 501(c)3 All Volunteer Cat Shelter is seeking someone to take the lead on preparing and submitting a grant application to the Maryland Department of Agriculture to secure funding for the AWLMC Spay/Neuter Program. This program is vital to our community because it provides low-cost spay/neuter services to low-income cat and dog owners in Montgomery County.\nNo prior grant-writing experience is needed.\n AWLMC applied for this grant last year, so we have an existing application and supporting materials that can be used as a foundation for this year's submission. This means we would not be starting from scratch. Stacey Wahl, who worked on last year's application, is available to serve as a consultant and provide guidance. \nThe grant application period opens in January 2027 and closes in mid-April 2027.\nIf you or someone you know would like to lead the work on this important project, please contact Stacey Wahl at\nstacey.wahl@awlmc.org\n. Did we mention that no prior grant-writing experience is needed?\n*The actual time is dependent upon your availability - very flexible\nNot approved for MCPS SSL hours.",
+      "needlinkURL": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=1359062",
+      "signupURL": "https://montgomerycountymd.galaxydigital.com/need/detail/?need_id=1359062",
+      "needaddress": "",
+      "needcity": "",
+      "needstate": "MD",
+      "needzip": "",
+      "needdatetype": "ongoing",
+      "needdate": "",
+      "registrationclosed": "",
+      "needhoursdescription": "Ongoing",
+      "needagerequirements": "",
+      "minAge": 0,
+      "maxAge": 0,
+      "needallowteams": false,
+      "needvolunteersneeded": 0,
+      "needcontact": "",
+      "interests": "Animals",
+      "qualifications": "",
+      "initiativetitle": "MCPS SSL",
+      "isSSL": true,
+      "isFamilyFriendly": true,
+      "isOutdoors": false,
+      "isVirtual": true,
       "tags": [],
       "dateadded": "",
       "dateupdated": "",
